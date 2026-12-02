@@ -1,0 +1,21 @@
+{
+ "corpus": "ar/buenos-aires/general-belgrano/acts",
+ "path": "argentina/buenos-aires/general-belgrano/acts",
+ "acts": 198,
+ "future_branch": "futuro",
+ "publisher": "Boletín Oficial Municipal de General Belgrano (SIBOM)",
+ "name": "General Belgrano",
+ "code": "AR-B-GENERAL-BELGRANO",
+ "language": "es",
+ "coverage": "198 acts, 198 dated versions from 2018-05-27 to 2026-10-15; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2018-05-27",
+ "record_to": "2026-11-01",
+ "checked_on": "2026-11-01",
+ "record_note": "Publisher: Boletín Oficial Municipal de General Belgrano (SIBOM).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
